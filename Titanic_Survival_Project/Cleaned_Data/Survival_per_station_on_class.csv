@@ -1,0 +1,4 @@
+Embarked,Survival_rate_per_station,Percentage_first_class_passengers,Percentage_second_class_passengers,Percentage_third_class_passengers,Percentage_first_class_non_survivors,Percentage_first_class_survivors,Percentage_second_class_non_survivors,Percentage_second_class_survivors,Percentage_third_class_non_survivors,Percentage_third_class_survivors
+C,55.36,50.6,10.12,39.29,30.59,69.41,47.06,52.94,62.12,37.88
+Q,38.96,2.6,3.9,93.51,50.0,50.0,33.33,66.67,62.5,37.5
+S,33.7,19.72,25.47,54.81,41.73,58.27,53.66,46.34,81.02,18.98

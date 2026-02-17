@@ -1,0 +1,4 @@
+Embarked,Number_of_passengers,Number_of_survivors,Survival_rate_per_station,Percentage_female_passengers,Percentage_male_passengers,Percentage_females_non_survivors,Percentage_female_survivors,Percentage_males_non_survivors,Percentage_male_survivors
+C,168,93,55.36,43.45,56.55,12.33,87.67,69.47,30.53
+Q,77,30,38.96,46.75,53.25,25.0,75.0,92.68,7.32
+S,644,217,33.7,31.52,68.48,31.03,68.97,82.54,17.46
